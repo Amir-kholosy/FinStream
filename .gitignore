@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+*.env
+.docker/
+airflow/logs/
+*.pyc
+
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker / local
+s3_local_cache/
+clickhouse_data/
+postgres_data/
+redis_data/
+
+Aws-access-keys.txt
+data/raw/**/*.csv
+
+
+producer_state/*.json
+producer_state/*.tmp
+
+
+data/downloads/
+
+
+market_news_all_check
+market_news_check
+market_ticks_all
+market_ticks_live_fixed
+market_ticks_sample
+market_ticks_today
+
+
+# Java / Maven build output
+target/
+flink-jobs/target/
+*.class
+*.jar
+
+
+# Local runtime state
+monitoring/.health_state.json
+producer_state/
+
+# Workstation settings, credentials, data extracts and Power BI caches
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+*.parquet
+*.pbix
+*.bkp
+*.dtmp
+~$*
+latest_market_part
+data/raw/*
+!data/raw/.gitkeep
+data/sample/*
+!data/sample/.gitkeep
